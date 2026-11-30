@@ -103,7 +103,6 @@ export default function RootLayout({
         <meta name="google" content="notranslate" />
       </head>
       <body className={`body ${notoSansKR.className}`}>
-        <script src="/shatamilo.js" async />
         <JsonLd />
         {children}
       </body>
