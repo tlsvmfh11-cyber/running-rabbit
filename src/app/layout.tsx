@@ -11,7 +11,7 @@ const notoSansKR = Noto_Sans_KR({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://daltorunningrabbit.com"),
-  title: "강남 달토 · 달리는토끼(런닝래빗) 2026 가격·시스템·위치 총정리",
+  title: "강남 달토 가격·후기·시스템 총정리",
   description:
     "강남 달토(달리는토끼·런닝래빗) 2026년 12월 최신 정찰제 가격표, 1부·2부 초이스 시스템, 삼정호텔 별관(언주역 3분) 위치·주차, VIP룸 실사진 총정리. 신대표 24시 직통 010-2303-3778.",
   authors: [{ name: "강남 달토 달리는토끼 런닝래빗" }],
