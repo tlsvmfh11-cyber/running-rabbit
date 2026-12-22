@@ -1,20 +1,26 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /_next/static/
-Disallow: /_next/data/
-Disallow: /404
 
 User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Yeti
 Allow: /
 
+User-agent: Daumoa
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
-User-agent: Daumoa
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://daltorunningrabbit.com/sitemap.xml

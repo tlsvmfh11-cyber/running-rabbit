@@ -6,10 +6,24 @@
   --foreground: #ededed;
 }
 
-/* 블랙앤골드 럭셔리 테마 - Next.js */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+/* 블랙앤골드 럭셔리 테마 */
 body {
-  /* background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%) !important; */
-  color: #ffffff !important;
+  color: #ffffff;
+  background: var(--background);
+  font-family: "Noto Sans KR", Arial, Helvetica, sans-serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 .text--henry,
@@ -19,10 +33,10 @@ body {
 .text--subtitle-2,
 .text--subtitle-3,
 .text--section-label,
-h1, h2, h3, h4, h5, h6 {
-  color: #d4af37 !important;
-  font-weight: 700 !important;
-  text-shadow: 0 0 20px rgba(212, 175, 55, 0.3) !important;
+h1, h2 {
+  color: #d4af37;
+  font-weight: 700;
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
 }
 
 .text--henry {
@@ -51,16 +65,7 @@ h1, h2, h3, h4, h5, h6 {
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-/* Dark mode is now permanent - removed automatic theme switching */
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --font-sans: "Noto Sans KR", Arial, Helvetica, sans-serif;
 }
 
 /* 링크 밑줄 제거 - 고급스러운 디자인 */
